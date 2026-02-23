@@ -1,0 +1,4 @@
+eclipse.preferences.version=1
+encoding//src/BME280.c=UTF-8
+encoding//src/i2c_stm32f4.c=UTF-8
+encoding//src/main.c=UTF-8
